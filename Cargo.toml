@@ -21,7 +21,7 @@ name = "pspm"
 version = "0.1.0"
 edition = "2021"
 description = "Password Security Posture Management — local-first vault auditing, breach detection, AI-assisted organization, and password rotation"
-authors = ["Navin B. Ruas <founder@nbr.company>"]
+authors = ["Navin B. Ruas <contact@navinbruas.com>"]
 
 [dependencies]
 pspm-core = { path = "crates/pspm-core" }
